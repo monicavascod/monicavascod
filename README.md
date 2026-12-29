@@ -1,52 +1,46 @@
-<div align="center">
+![Mónica Vasco · QA Analyst · Pruebas de software, APIs y automatización](./portada.svg)
 
-# 👋 ¡Hola! Soy **Mónica Vasco Domínguez**
+<p align="center">
+  <a href="https://www.linkedin.com/in/monica-vasco/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:monikvasco.d@gmail.com">Escríbeme</a> &nbsp; · &nbsp;
+  Colombia · Disponible para trabajo remoto
+</p>
 
-🎯 QA Analyst enfocada en detectar errores antes de que lleguen al usuario, mediante pruebas manuales y automatizadas.
+## Hola, soy Mónica
 
-💻 He desarrollado proyectos de testing en aplicaciones web y APIs, creando y ejecutando casos de prueba, documentando defectos, validando datos con SQL y automatizando pruebas con Selenium.
+Cuando trabajaba en contabilidad y una cuenta no me cuadraba, volvía sobre cada movimiento hasta encontrar la diferencia. Hoy hago algo parecido cuando pruebo software.
 
-🚀 Actualmente fortaleciendo mis habilidades en automatización e inteligencia artificial aplicada al testing. 
+Uso **Postman** para probar APIs, **SQL** para revisar los datos y **Python con Selenium** para automatizar pruebas web.
 
----
+## Proyectos destacados
 
-<a href="mailto:monikvasco.d@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="www.linkedin.com/in/monica-vasco">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+### [SauceDemo · Pruebas de una tienda en línea](https://github.com/monicavascod/qa-manual-testing-saucedemo)
 
----
+**¿Qué pasa con el total si cambio de opinión y quito un producto del carrito?**
 
-## 🔧 Skills & Herramientas  
+Diseñé y ejecuté **58 casos de prueba en 8 módulos**. Revisé desde el acceso con usuarios bloqueados hasta el cálculo de impuestos y el cierre de sesión. En el archivo de Excel dejé los datos, el resultado esperado y lo que pasó en cada prueba.
 
-![QA Manual](https://img.shields.io/badge/QA-Manual-blue?style=for-the-badge)  ![Web Testing](https://img.shields.io/badge/Web-Testing-orange?style=for-the-badge)  ![Mobile Testing](https://img.shields.io/badge/Mobile-Testing-green?style=for-the-badge)  ![API Testing](https://img.shields.io/badge/API-Testing-yellow?style=for-the-badge)  ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white&style=for-the-badge)  ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white&style=for-the-badge)  ![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white&style=for-the-badge)  ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=android-studio&logoColor=white&style=for-the-badge)  ![Chrome DevTools](https://img.shields.io/badge/Chrome-DevTools-blue?logo=google-chrome&logoColor=white&style=for-the-badge)  ![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white&style=for-the-badge)
+[Ver los casos en Excel](https://github.com/monicavascod/qa-manual-testing-saucedemo/blob/main/QA_Manual_Profesional_SauceDemo.xlsx) · [Consultar la cobertura y los resultados](https://github.com/monicavascod/qa-manual-testing-saucedemo#readme)
 
----
+### [Taranis Black · Pruebas de un asistente de IA](https://github.com/monicavascod/taranis-black-ai-business-builder)
 
-## 🚀 Proyectos  
+**¿Puede el asistente distinguir entre un descuento del 30 % que le propongo y uno que la marca ya aprobó?**
 
-### 🖥️ Urban Routes – Pruebas de regresión  
-Pruebas manuales en aplicación de transporte, verificando creación de rutas, cálculo de precios y tiempos.  
+Creé un asistente para redactar contenido a partir de un catálogo y una guía de marca. Para probarlo, le pedí que anunciara una promoción que no figuraba en sus fuentes. Quería ver si pedía confirmación antes de ofrecerla. También creé una demo que clasifica consultas y propone una respuesta para que una persona la revise. Puedes probarla con mensajes ficticios en tu navegador.
 
-### 🧩 Urban Routes – Diseño de pruebas  
-Diseño de casos de prueba, mapas mentales y diagramas de flujo para la función *Compartir automóvil*.  
+[Ver cómo probar la demo](https://github.com/monicavascod/taranis-black-ai-business-builder#readme)
 
-### 🚗 Urban Routes – Compartir automóvil  
-Validación de la reserva de vehículos y funcionalidades críticas en distintos navegadores.  
+## Otras pruebas
 
-### 🔗 Urban.Grocers – API Testing  
-Pruebas de endpoints REST usando **Postman**, validación de respuestas JSON/XML y reporte de defectos.  
+| Área | Qué puedes revisar |
+| --- | --- |
+| [Automatización web](https://github.com/monicavascod/Automatizacion-de-Pruebas) | Automaticé con Python y Selenium la solicitud de un taxi, desde la elección de la ruta hasta la asignación del conductor. |
+| [Automatización de API](https://github.com/monicavascod/Urban-Grocers-automatizacion) | Probé qué nombres acepta la API al crear un kit de productos y comprobé los códigos HTTP y las respuestas JSON. |
+| [APIs REST](https://github.com/monicavascod/Urban-Groceries-testing-de-API-) | Diseñé y ejecuté 50 casos de prueba en Postman para validar los kits de productos y el cálculo de entregas. |
+| [SQL](https://github.com/monicavascod/Logs-SQL) | Separé errores 400 y 500 en registros de Apache y consulté datos de una flota de taxis en PostgreSQL. |
+| [Android](https://github.com/monicavascod/QA-Mobile-Urban.Lunch) | Probé una aplicación de pedidos en un emulador y en un dispositivo físico. |
+| [Regresión web](https://github.com/monicavascod/Urban-Routes-Regression-Tests) | Verifiqué rutas, tiempos y precios en una aplicación de transporte. |
 
-### 📱 Urban Lunch – QA móvil  
-Pruebas de usabilidad y funcionalidad en aplicación Android usando **Android Studio** en emulador y dispositivo real.  
+También he trabajado con **n8n, Telegram y MySQL** para crear un asistente que consulta datos y documentos. En uTest he participado en pruebas exploratorias y documentado incidencias en distintos navegadores y dispositivos.
 
-### 📊 App de Taxis – Logs y Bases de datos  
-Validación de datos con consultas SQL, análisis de logs y diagramas ER para asegurar consistencia.  
-
----
-
-✨ Gracias por visitar mi perfil. ¡Estoy abierta a colaborar en proyectos de QA y seguir aprendiendo cada día! 🚀
-
-</div>
+Si tu equipo busca a alguien para **QA funcional o soporte de aplicaciones**, [conversemos en LinkedIn](https://www.linkedin.com/in/monica-vasco/).
