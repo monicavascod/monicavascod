@@ -1,46 +1,58 @@
-![Mónica Vasco · QA Analyst · Pruebas de software, APIs y automatización](./portada.svg)
+![Mónica Vasco · Software QA Analyst](./portada.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/monica-vasco/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:monikvasco.d@gmail.com">Escríbeme</a> &nbsp; · &nbsp;
-  Colombia · Disponible para trabajo remoto
+  <a href="mailto:monikvasco.d@gmail.com"><strong>Correo</strong></a> &nbsp; · &nbsp;
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=a39fb6b02b7b5203c73a48004237f533ed7c27a77b7f149a5515831f92c50dd2"><strong>Oracle Cloud Infrastructure Certified AI Foundations Associate</strong></a>
 </p>
 
-## Hola, soy Mónica
+## Sobre mí
 
-Cuando trabajaba en contabilidad y una cuenta no me cuadraba, volvía sobre cada movimiento hasta encontrar la diferencia. Hoy hago algo parecido cuando pruebo software.
+Soy analista QA. He probado flujos de compra, pedidos y reservas de transporte, desde la interfaz hasta las respuestas de la API. Para las pruebas manuales uso **Postman y SQL**. Automatizo con **Python, pytest, requests y Selenium**.
 
-Uso **Postman** para probar APIs, **SQL** para revisar los datos y **Python con Selenium** para automatizar pruebas web.
+En uTest he participado en pruebas exploratorias en macOS y iPadOS. Al reportar una incidencia incluyo la combinación de dispositivo y navegador, los pasos para reproducirla y la evidencia del fallo.
 
-## Proyectos destacados
+Busco desde Colombia un puesto remoto en **QA funcional o automatización de pruebas**.
 
-### [SauceDemo · Pruebas de una tienda en línea](https://github.com/monicavascod/qa-manual-testing-saucedemo)
+## Urban Grocers · Cuatro hallazgos en un campo de la API
 
-**¿Qué pasa con el total si cambio de opinión y quito un producto del carrito?**
+El nombre de un kit debía ser texto de entre 1 y 511 caracteres. Automaticé nueve pruebas para el campo `name`. En dos de ellas solo cambié las comillas del JSON. La API aceptó tanto `"123"` (texto) como `123` (número).
 
-Diseñé y ejecuté **58 casos de prueba en 8 módulos**. Revisé desde el acceso con usuarios bloqueados hasta el cálculo de impuestos y el cierre de sesión. En el archivo de Excel dejé los datos, el resultado esperado y lo que pasó en cada prueba.
+| Lo que envié | Respuesta esperada | Respuesta recibida |
+| --- | --- | --- |
+| [Nombre vacío](https://github.com/monicavascod/Urban-Grocers-automatizacion/blob/main/create_kit_name_kit_test.py#L42-L45) | `400` | `201` · Creó el kit |
+| [512 caracteres](https://github.com/monicavascod/Urban-Grocers-automatizacion/blob/main/create_kit_name_kit_test.py#L47-L52) | `400` | `201` · Creó el kit |
+| [Petición sin el campo `name`](https://github.com/monicavascod/Urban-Grocers-automatizacion/blob/main/create_kit_name_kit_test.py#L66-L72) | `400` | `500` · Error del servidor |
+| [Un número en lugar de texto](https://github.com/monicavascod/Urban-Grocers-automatizacion/blob/main/create_kit_name_kit_test.py#L74-L80) | `400` | `201` · Creó el kit |
 
-[Ver los casos en Excel](https://github.com/monicavascod/qa-manual-testing-saucedemo/blob/main/QA_Manual_Profesional_SauceDemo.xlsx) · [Consultar la cobertura y los resultados](https://github.com/monicavascod/qa-manual-testing-saucedemo#readme)
+Conservé en las pruebas el código `400` que pedía el requisito. Marqué los cuatro casos con `pytest.mark.xfail` y dejé el motivo en el código. Si la API empieza a devolver la respuesta esperada, pytest lo indica con `XPASS`.
 
-### [Taranis Black · Pruebas de un asistente de IA](https://github.com/monicavascod/taranis-black-ai-business-builder)
+[Ver las nueve pruebas en Python](https://github.com/monicavascod/Urban-Grocers-automatizacion/blob/main/create_kit_name_kit_test.py) · [Ver las pruebas manuales en Postman](https://github.com/monicavascod/Urban-Groceries-testing-de-API-#readme)
 
-**¿Puede el asistente distinguir entre un descuento del 30 % que le propongo y uno que la marca ya aprobó?**
+## Otras decisiones de prueba
 
-Creé un asistente para redactar contenido a partir de un catálogo y una guía de marca. Para probarlo, le pedí que anunciara una promoción que no figuraba en sus fuentes. Quería ver si pedía confirmación antes de ofrecerla. También creé una demo que clasifica consultas y propone una respuesta para que una persona la revise. Puedes probarla con mensajes ficticios en tu navegador.
+### Urban Routes · Dos respuestas válidas al pedir un taxi
 
-[Ver cómo probar la demo](https://github.com/monicavascod/taranis-black-ai-business-builder#readme)
+Al confirmar el viaje, la pantalla puede mostrar «Buscar automóvil» o pasar directamente a «El conductor llegará». Si la prueba solo aceptara el primer mensaje, una asignación rápida se registraría como un fallo. Con Selenium validé ambos estados y dejé la comprobación del conductor en una prueba aparte.
 
-## Otras pruebas
+[Ver las dos comprobaciones en el código](https://github.com/monicavascod/Automatizacion-de-Pruebas/blob/main/main.py#L82-L101)
 
-| Área | Qué puedes revisar |
-| --- | --- |
-| [Automatización web](https://github.com/monicavascod/Automatizacion-de-Pruebas) | Automaticé con Python y Selenium la solicitud de un taxi, desde la elección de la ruta hasta la asignación del conductor. |
-| [Automatización de API](https://github.com/monicavascod/Urban-Grocers-automatizacion) | Probé qué nombres acepta la API al crear un kit de productos y comprobé los códigos HTTP y las respuestas JSON. |
-| [APIs REST](https://github.com/monicavascod/Urban-Groceries-testing-de-API-) | Diseñé y ejecuté 50 casos de prueba en Postman para validar los kits de productos y el cálculo de entregas. |
-| [SQL](https://github.com/monicavascod/Logs-SQL) | Separé errores 400 y 500 en registros de Apache y consulté datos de una flota de taxis en PostgreSQL. |
-| [Android](https://github.com/monicavascod/QA-Mobile-Urban.Lunch) | Probé una aplicación de pedidos en un emulador y en un dispositivo físico. |
-| [Regresión web](https://github.com/monicavascod/Urban-Routes-Regression-Tests) | Verifiqué rutas, tiempos y precios en una aplicación de transporte. |
+### SauceDemo · El total de una compra
 
-También he trabajado con **n8n, Telegram y MySQL** para crear un asistente que consulta datos y documentos. En uTest he participado en pruebas exploratorias y documentado incidencias en distintos navegadores y dispositivos.
+En una compra de dos productos de $29.99 y $9.99, separé el cálculo en tres casos. Así puedo identificar dónde empieza una diferencia en el importe final.
 
-Si tu equipo busca a alguien para **QA funcional o soporte de aplicaciones**, [conversemos en LinkedIn](https://www.linkedin.com/in/monica-vasco/).
+- `CMP-004` · Subtotal esperado de **$39.98**.
+- `CMP-005` · Impuesto esperado de **$3.20**.
+- `CMP-006` · Total esperado de **$43.18**.
+
+[Ver la matriz de 58 casos de prueba en Excel](https://github.com/monicavascod/qa-manual-testing-saucedemo/blob/main/QA_Manual_Profesional_SauceDemo.xlsx)
+
+### Taranis Black · Pruebas de un asistente de IA
+
+Le pedí al asistente que redactara un correo con un descuento del 30 % sin una promoción aprobada. En el primer intento dejó condiciones comerciales entre corchetes dentro del correo. Ajusté las instrucciones y repetí la solicitud. Esta vez, las condiciones pendientes quedaron solo en las notas de revisión.
+
+[Ver los resultados del proyecto](https://github.com/monicavascod/taranis-black-ai-business-builder#resultados-y-evidencias)
+
+---
+
+[Consultas en PostgreSQL y análisis de logs](https://github.com/monicavascod/Logs-SQL#readme) &nbsp; · &nbsp; [Pruebas de pedidos en Android](https://github.com/monicavascod/QA-Mobile-Urban.Lunch#readme)
